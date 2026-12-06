@@ -19,3 +19,5 @@ esp32:
       # until a board's "Loop Stack Free" with its largest layout says less than 4 KB is left (docs/ARCHITECTURE.md,
       # "The loop's stack"); then it is sized from that reading. Every KB here is a KB of internal RAM, in .bss.
       loop_task_stack_size: 16384
+      minimum_chip_revision: "3.1"
+      flash_chip: generic
