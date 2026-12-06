@@ -46,18 +46,18 @@ output:
     # bench CYD). The 4-inch Guition went the same way for the same reason (GitHub #5, 150 Hz).
     frequency: ${BACKLIGHT_FREQUENCY}
 
-  - platform: ledc
-    id: output_red
-    pin: GPIO4
-    inverted: true
-  - platform: ledc
-    id: output_green
-    pin: GPIO16
-    inverted: true
-  - platform: ledc
-    id: output_blue
-    pin: GPIO17
-    inverted: true
+#  - platform: ledc
+#    id: output_red
+#    pin: GPIO4
+#    inverted: true
+#  - platform: ledc
+#    id: output_green
+#    pin: GPIO16
+#    inverted: true
+#  - platform: ledc
+#    id: output_blue
+#    pin: GPIO17
+#    inverted: true
 
 
 # Touchscreen configuration (XPT2046, resistive, via SPI)
