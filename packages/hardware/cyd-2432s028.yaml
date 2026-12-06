@@ -19,6 +19,7 @@ esp32:
       # 032c board (rev 3.1 confirmed), but this is a different physical board
       # with an unknown chip revision. With an unjustifiably high minimum
       # the firmware simply refuses to boot.
+      minimum_chip_revision: 3.1
   variant: esp32
 
 # Two SPI buses used by the CYD:
