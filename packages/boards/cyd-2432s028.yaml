@@ -30,7 +30,7 @@ packages:
   backlight: !include ../features/backlight.yaml
   self_test: !include ../features/self-test.yaml
   # The light on the RGB LED on the back of the board (the outputs are below).
-  led: !include ../features/rgb-led.yaml
+  #led: !include ../features/rgb-led.yaml
   # The BOOT key, GPIO0, as the standby key: a press puts the screen in standby or wakes it.
   standby_key: !include ../features/standby-key.yaml
 
