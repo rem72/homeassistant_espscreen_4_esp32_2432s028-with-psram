@@ -21,6 +21,11 @@ esp32:
       # the firmware simply refuses to boot.
       minimum_chip_revision: 3.1
   variant: esp32
+  
+# Activa la PSRAM instalada físicamente
+psram:
+  mode: quad
+  speed: 80MHz
 
 # Two SPI buses used by the CYD:
 # - lcd: built-in display
